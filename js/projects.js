@@ -19,15 +19,15 @@ const projects = [
   },
   {
     id: 2,
-    title: "서비스 소개 페이지 구축",
-    period: "2023.09 ~ 2023.12",
-    sortDate: "2023-12",
+    title: "SK AX AI SCM 구축",
+    period: "2026.04 ~ 2026.12",
+    sortDate: "2026-12",
     description: "서비스 소개 및 주요 기능 안내 페이지 구축",
-    client: "DEF 기업",
-    agency: null,
-    role: ["퍼블리싱", "UI 개발"],
-    skills: ["HTML5", "SCSS", "JavaScript"],
-    repoUrl: "https://github.com/...",
+    client: "SK",
+    agency: "매그넘빈트",
+    role: ["퍼블리싱", "PA"],
+    skills: ["HTML", "JavaScript"],
+    repoUrl: "https://lsh0127.github.io/project-24-skax/",
     thumbnail: null
   }
 ];
