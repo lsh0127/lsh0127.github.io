@@ -1,0 +1,606 @@
+
+/* ========================================
+   01. RESET & BASE
+======================================== */
+
+:root {
+  --color-text: #222;
+  --color-sub: #666;
+  --color-muted: #999;
+  --color-line: #e5e5e5;
+  --color-bg: #fff;
+  --content-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Pretendard', sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+
+/* ========================================
+   02. COMMON
+======================================== */
+
+.header,
+main,
+.footer {
+  width: min(var(--content-width), calc(100% - 80px));
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   03. HEADER
+======================================== */
+
+.header {
+  height: 90px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+
+/* ========================================
+   04. HERO
+======================================== */
+
+.hero {
+  padding: 140px 0 150px;
+}
+
+.hero-label {
+  margin-bottom: 22px;
+  color: var(--color-sub);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+
+/* ========================================
+   05. INTRO
+======================================== */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 0.8fr;
+  gap: 60px;
+  padding: 55px 0 65px;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.intro h2 {
+  margin-bottom: 16px;
+  color: var(--color-sub);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.intro p {
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.intro a {
+  transition: color 0.2s;
+}
+
+.intro a:hover {
+  color: var(--color-muted);
+}
+
+
+/* ========================================
+   06. PROJECTS
+======================================== */
+
+.projects {
+  padding: 140px 0 160px;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 65px;
+}
+
+.section-label {
+  margin-bottom: 12px;
+  color: var(--color-sub);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+
+.projects-heading h2 {
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+}
+
+
+/* ========================================
+   07. VIEW TOGGLE
+======================================== */
+
+.view-toggle {
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid var(--color-line);
+  border-radius: 4px;
+}
+
+.view-toggle button {
+  padding: 7px 15px;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: var(--color-sub);
+  font-size: 13px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.view-toggle button[aria-pressed="true"] {
+  background: var(--color-text);
+  color: #fff;
+}
+
+
+/* ========================================
+   08. PROJECT FILTERS
+======================================== */
+
+.project-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 28px 0;
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.filter-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.filter-label {
+  flex: 0 0 45px;
+  padding-top: 7px;
+  color: var(--color-sub);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-options button {
+  padding: 6px 13px;
+  border: 1px solid var(--color-line);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--color-sub);
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.filter-options button[aria-pressed="true"] {
+  border-color: var(--color-text);
+  background: var(--color-text);
+  color: #fff;
+}
+
+
+/* ========================================
+   09. PROJECT SUMMARY
+======================================== */
+
+.project-summary {
+  padding: 25px 0;
+  color: var(--color-sub);
+  font-size: 14px;
+}
+
+
+/* ========================================
+   10. PROJECT LIST
+======================================== */
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-item {
+  padding: 45px 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.project-item:last-child {
+  border-bottom: 1px solid var(--color-line);
+}
+
+/* Project Title */
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.project-title {
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.project-period {
+  flex-shrink: 0;
+  color: var(--color-sub);
+  font-size: 14px;
+}
+
+/* Project Description */
+
+.project-description {
+  margin-bottom: 28px;
+  color: var(--color-sub);
+  font-size: 15px;
+}
+
+/* Project Information */
+
+.project-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 50px;
+}
+
+.project-meta-item {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.project-meta-label {
+  flex: 0 0 65px;
+  color: var(--color-muted);
+}
+
+.project-meta-value {
+  color: var(--color-sub);
+}
+
+/* Project Links */
+
+.project-links {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+  font-size: 13px;
+}
+
+.project-links a {
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--color-text);
+}
+
+.project-links .private {
+  color: var(--color-muted);
+}
+
+
+/* ========================================
+   11. THUMBNAIL VIEW
+======================================== */
+
+.project-list[data-view="grid"] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 55px 30px;
+}
+
+.project-list[data-view="grid"] .project-item {
+  min-width: 0;
+  padding: 0 0 30px;
+  border-top: 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+/* Thumbnail Image */
+
+.project-thumbnail {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  margin-bottom: 24px;
+  overflow: hidden;
+  background: #f2f2f2;
+}
+
+.project-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-thumbnail.empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #aaa;
+  font-size: 13px;
+}
+
+/* Thumbnail Information */
+
+.project-list[data-view="grid"] .project-top {
+  display: block;
+}
+
+.project-list[data-view="grid"] .project-title {
+  font-size: 20px;
+}
+
+.project-list[data-view="grid"] .project-period {
+  display: block;
+  margin-top: 5px;
+}
+
+.project-list[data-view="grid"] .project-description {
+  margin-top: 12px;
+  margin-bottom: 22px;
+}
+
+.project-list[data-view="grid"] .project-meta {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+
+/* ========================================
+   12. EMPTY RESULT
+======================================== */
+
+.project-empty {
+  padding: 100px 20px;
+  color: var(--color-sub);
+  text-align: center;
+  font-size: 15px;
+}
+
+
+/* ========================================
+   13. FOOTER
+======================================== */
+
+.footer {
+  padding: 30px 0 45px;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+
+/* ========================================
+   14. RESPONSIVE : TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+
+  .header,
+  main,
+  .footer {
+    width: calc(100% - 60px);
+  }
+
+  .hero {
+    padding: 120px 0;
+  }
+
+  .intro {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .projects {
+    padding: 110px 0 130px;
+  }
+
+}
+
+
+/* ========================================
+   15. RESPONSIVE : MOBILE
+======================================== */
+
+@media (max-width: 767px) {
+
+  .header,
+  main,
+  .footer {
+    width: calc(100% - 40px);
+  }
+
+  /* Header */
+
+  .header {
+    height: 70px;
+  }
+
+  /* Hero */
+
+  .hero {
+    padding: 100px 0 110px;
+  }
+
+  .hero-label {
+    font-size: 11px;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 10vw, 64px);
+    letter-spacing: -2px;
+  }
+
+  /* Intro */
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px 0;
+  }
+
+  .intro h2 {
+    margin-bottom: 10px;
+  }
+
+  /* Projects */
+
+  .projects {
+    padding: 90px 0 100px;
+  }
+
+  .projects-header {
+    align-items: flex-end;
+    margin-bottom: 40px;
+  }
+
+  .projects-heading h2 {
+    font-size: 38px;
+  }
+
+  .view-toggle button {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+
+  /* Filters */
+
+  .project-filters {
+    gap: 18px;
+    padding: 22px 0;
+  }
+
+  .filter-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .filter-label {
+    flex-basis: auto;
+    padding: 0;
+  }
+
+  .filter-options {
+    gap: 7px;
+  }
+
+  .filter-options button {
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+
+  /* Project List */
+
+  .project-item {
+    padding: 35px 0;
+  }
+
+  .project-top {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .project-title {
+    font-size: 20px;
+  }
+
+  .project-description {
+    margin-bottom: 22px;
+    font-size: 14px;
+  }
+
+  .project-meta {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .project-meta-item {
+    font-size: 13px;
+  }
+
+  /* Thumbnail View */
+
+  .project-list[data-view="grid"] {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .project-list[data-view="grid"] .project-item {
+    padding-bottom: 30px;
+  }
+
+  .project-list[data-view="grid"] .project-title {
+    font-size: 19px;
+  }
+
+}
