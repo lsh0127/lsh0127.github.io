@@ -1,6 +1,6 @@
 
 /* ========================================
-   01. PROJECT DATA
+  01. PROJECT DATA
 ======================================== */
 
 const projects = [
@@ -12,8 +12,8 @@ const projects = [
   //   description: "기업 공식 홈페이지 반응형 웹 구축 및 UI 개선",
   //   client: "ABC 기업",
   //   agency: "XYZ 에이전시",
-  //   role: ["퍼블리싱", "반응형 구축"],
-  //   skills: ["HTML", "CSS", "JavaScript"],
+  //   role: ["퍼블리싱", "반응형 구축", ],
+  //   skills: ["HTML", "CSS", "JavaScript", ],
   //   repoUrl: null,
   //   thumbnail: "images/projects/project-01.jpg"
   // },
@@ -25,8 +25,8 @@ const projects = [
     description: null,
     client: "SK",
     agency: "매그넘빈트",
-    role: ["퍼블리싱", "PA"],
-    skills: ["HTML", "CSS", "JavaScript", "Design"],
+    role: ["퍼블리싱", ],
+    skills: ["HTML", "CSS", "JavaScript", "Design", ],
     repoUrl: "https://lsh0127.github.io/project-24-skax-admin/",
     thumbnail: null
   },
@@ -38,8 +38,8 @@ const projects = [
     description: null,
     client: "SK",
     agency: "매그넘빈트",
-    role: ["퍼블리싱", "PA"],
-    skills: ["HTML", "CSS", "JavaScript"],
+    role: ["퍼블리싱", ],
+    skills: ["HTML", "CSS", "JavaScript", ],
     repoUrl: "https://lsh0127.github.io/project-24-skax/",
     thumbnail: null
   },
@@ -52,8 +52,8 @@ const projects = [
     description: null,
     client: "SK 쉴더스",
     agency: "서원",
-    role: ["퍼블리싱", "PA"],
-    skills: ["HTML", "CSS", "JavaScript"],
+    role: ["퍼블리싱", ],
+    skills: ["HTML", "CSS", "JavaScript", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -65,8 +65,8 @@ const projects = [
     description: null,
     client: "카카오",
     agency: "서원",
-    role: ["퍼블리싱", "PA", "금융권"],
-    skills: ["HTML", "CSS", "Vue"],
+    role: ["퍼블리싱", "금융권", ],
+    skills: ["HTML", "CSS", "Vue", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -78,8 +78,8 @@ const projects = [
     description: null,
     client: " JB 우리캐피탈",
     agency: "현대모비스",
-    role: ["퍼블리싱", "PL", "금융권"],
-    skills: ["HTML", "CSS", "JavaScript"],
+    role: ["퍼블리싱", "PL", "금융권", ],
+    skills: ["HTML", "CSS", "JavaScript", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -91,8 +91,8 @@ const projects = [
     description: null,
     client: "삼성 SDS",
     agency: "미디어포스앤컴퍼니",
-    role: ["퍼블리싱"],
-    skills: ["HTML", "CSS", "Vue"],
+    role: ["퍼블리싱", ],
+    skills: ["HTML", "CSS", "Vue", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -104,8 +104,8 @@ const projects = [
     description: null,
     client: "농협은행",
     agency: "LG CNS",
-    role: ["퍼블리싱", "PA", "금융권"],
-    skills: ["HTML", "CSS"],
+    role: ["퍼블리싱", "금융권", ],
+    skills: ["HTML", "CSS", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -117,8 +117,8 @@ const projects = [
     description: "병원 최초 웹접근성 인증마크 획득",
     client: "삼성서울병원",
     agency: "애드캡슐",
-    role: ["퍼블리싱", "PL"],
-    skills: ["HTML", "CSS", "모바일", "웹접근성"],
+    role: ["퍼블리싱", "PL", ],
+    skills: ["HTML", "CSS", "모바일", "웹접근성", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -130,8 +130,8 @@ const projects = [
     description: null,
     client: "신한",
     agency: "삼도리",
-    role: ["퍼블리싱", "PL", "금융권"],
-    skills: ["HTML", "CSS", "모바일", "React"],
+    role: ["퍼블리싱", "PL", "금융권", ],
+    skills: ["HTML", "CSS", "모바일", "React", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -143,8 +143,8 @@ const projects = [
     description: null,
     client: "삼성 SDS",
     agency: "매그넘빈트",
-    role: ["퍼블리싱", "PL"],
-    skills: ["HTML", "CSS"],
+    role: ["퍼블리싱", "PL", ],
+    skills: ["HTML", "CSS", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -156,8 +156,8 @@ const projects = [
     description: "롯데 오토옥션 글로벌",
     client: "롯데렌탈",
     agency: "지트인",
-    role: ["퍼블리싱", "PL"],
-    skills: ["HTML", "CSS", "JavaScript", "모바일"],
+    role: ["퍼블리싱", "PL", ],
+    skills: ["HTML", "CSS", "JavaScript", "모바일", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -169,8 +169,8 @@ const projects = [
     description: "시스템 앱 구축",
     client: "에스에스뉴테크",
     agency: "미니 소프트",
-    role: ["퍼블리싱", "PA"],
-    skills: ["HTML", "CSS", "모바일", "Vue"],
+    role: ["퍼블리싱", ],
+    skills: ["HTML", "CSS", "모바일", "Vue", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -182,8 +182,8 @@ const projects = [
     description: null,
     client: "삼성카드 ",
     agency: "바인소프트",
-    role: ["퍼블리싱", "PL", "금융권"],
-    skills: ["HTML", "CSS", "Vue", "모바일", "웹접근성"],
+    role: ["퍼블리싱", "PL", "금융권", ],
+    skills: ["HTML", "CSS", "Vue", "모바일", "웹접근성", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -195,8 +195,8 @@ const projects = [
     description: null,
     client: "농협정보시스템",
     agency: "프론비즈",
-    role: ["퍼블리싱", "PA", "금융권"],
-    skills: ["HTML", "CSS", "JQuery", "모바일", "웹접근성"],
+    role: ["퍼블리싱", "PA", "금융권", ],
+    skills: ["HTML", "CSS", "JQuery", "모바일", "웹접근성", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -208,8 +208,8 @@ const projects = [
     description: null,
     client: "AXA 손해보험",
     agency: "솔인시스템",
-    role: ["퍼블리싱", "PL", "관리", "금융권"],
-    skills: ["HTML", "CSS"],
+    role: ["퍼블리싱", "PL", "관리", "금융권", ],
+    skills: ["HTML", "CSS", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -222,7 +222,7 @@ const projects = [
     client: "KT",
     agency: "오투유엑스",
     role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS"],
+    skills: ["HTML", "CSS", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -235,7 +235,7 @@ const projects = [
     client: "KB캐피탈",
     agency: "오투유엑스",
     role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS", "모바일"],
+    skills: ["HTML", "CSS", "모바일", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -248,7 +248,7 @@ const projects = [
     client: "롯데 컬쳐웍스",
     agency: "메가존",
     role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS", "모바일", "웹접근성"],
+    skills: ["HTML", "CSS", "모바일", "웹접근성", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -260,8 +260,8 @@ const projects = [
     description: null,
     client: "금성출판사",
     agency: "미니게이트",
-    role: ["퍼블리싱"],
-    skills: ["HTML", "CSS", "반응형"],
+    role: ["퍼블리싱", ],
+    skills: ["HTML", "CSS", "반응형", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -273,8 +273,8 @@ const projects = [
     description: null,
     client: "SKT",
     agency: "다솜 ENC",
-    role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS"],
+    role: ["퍼블리싱", ],
+    skills: ["HTML", "CSS", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -287,7 +287,7 @@ const projects = [
     client: "게임물 관리 위원회",
     agency: "시스원",
     role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS", "반응형", "웹접근성"],
+    skills: ["HTML", "CSS", "반응형", "웹접근성", ],
     repoUrl: null,
     thumbnail: null
   },
