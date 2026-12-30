@@ -18,7 +18,7 @@ const projects = [
   //   thumbnail: "images/projects/project-01.jpg"
   // },
   {
-    id: 25,
+    id: 24,
     title: "SK AX AI SCM 구축 / 관리자",
     period: "2026.04 ~ 2026.12",
     sortDate: "2026-12",
@@ -31,7 +31,7 @@ const projects = [
     thumbnail: null
   },
   {
-    id: 24,
+    id: 23,
     title: "SK AX AI SCM 구축",
     period: "2026.04 ~ 2026.12",
     sortDate: "2026-12",
@@ -45,8 +45,8 @@ const projects = [
   },
 
   {
-    id: 23,
-    title: "시큐디움 고도화",
+    id: 22,
+    title: "시큐디움 포탈 고도화 2차",
     period: "2025.10 ~ 2026.02",
     sortDate: "2026-02",
     description: null,
@@ -58,7 +58,7 @@ const projects = [
     thumbnail: null
   },
   {
-    id: 22,
+    id: 21,
     title: "카카오 뱅크 정보보호정책 관리 시스템",
     period: "2025.06 ~ 2025.10",
     sortDate: "2025-10",
@@ -80,6 +80,19 @@ const projects = [
     agency: "현대모비스",
     role: ["퍼블리싱", "PL", "금융권"],
     skills: ["HTML", "CSS", "JavaScript"],
+    repoUrl: null,
+    thumbnail: null
+  },
+  {
+    id: 18,
+    title: "NexPrime SCM 모바일 CX 개선",
+    period: "2024.11 ~ 2024.11",
+    sortDate: "2024-11",
+    description: null,
+    client: "삼성 SDS",
+    agency: "미디어포스앤컴퍼니",
+    role: ["퍼블리싱"],
+    skills: ["HTML", "CSS", "Vue"],
     repoUrl: null,
     thumbnail: null
   },
@@ -157,7 +170,7 @@ const projects = [
     client: "에스에스뉴테크",
     agency: "미니 소프트",
     role: ["퍼블리싱", "PA"],
-    skills: ["HTML", "CSS", "Vue"],
+    skills: ["HTML", "CSS", "모바일", "Vue"],
     repoUrl: null,
     thumbnail: null
   },
@@ -197,6 +210,84 @@ const projects = [
     agency: "솔인시스템",
     role: ["퍼블리싱", "PL", "관리", "금융권"],
     skills: ["HTML", "CSS"],
+    repoUrl: null,
+    thumbnail: null
+  },
+  {
+    id: 6,
+    title: "KT 온오프 마케팅 솔루션",
+    period: "2020.07 ~ 2020.10",
+    sortDate: "2020-2020.07 ~ 2020.10",
+    description: null,
+    client: "KT",
+    agency: "오투유엑스",
+    role: ["퍼블리싱", "PL",],
+    skills: ["HTML", "CSS"],
+    repoUrl: null,
+    thumbnail: null
+  },
+  {
+    id: 5,
+    title: "KB캐피탈 차이지 3.0고도화",
+    period: "2020.03 ~ 2020.06",
+    sortDate: "2020-06",
+    description: null,
+    client: "KB캐피탈",
+    agency: "오투유엑스",
+    role: ["퍼블리싱", "PL",],
+    skills: ["HTML", "CSS", "모바일"],
+    repoUrl: null,
+    thumbnail: null
+  },
+  {
+    id: 4,
+    title: "롯데시네마 예매채널 리뉴얼",
+    period: "2019.07 ~ 2019.12",
+    sortDate: "2019-12",
+    description: null,
+    client: "롯데 컬쳐웍스",
+    agency: "메가존",
+    role: ["퍼블리싱", "PL",],
+    skills: ["HTML", "CSS", "모바일", "웹접근성"],
+    repoUrl: null,
+    thumbnail: null
+  },
+  {
+    id: 3,
+    title: "푸르넷 리뉴얼",
+    period: "2019.01 ~ 2019.05",
+    sortDate: "2019-05",
+    description: null,
+    client: "금성출판사",
+    agency: "미니게이트",
+    role: ["퍼블리싱"],
+    skills: ["HTML", "CSS", "반응형"],
+    repoUrl: null,
+    thumbnail: null
+  },
+  {
+    id: 2,
+    title: "SKT T.Key 대리점 지원 시스템 고도화",
+    period: "2018.08 ~ 2018.12",
+    sortDate: "2018-12",
+    description: null,
+    client: "SKT",
+    agency: "다솜 ENC",
+    role: ["퍼블리싱", "PL",],
+    skills: ["HTML", "CSS"],
+    repoUrl: null,
+    thumbnail: null
+  },
+  {
+    id: 1,
+    title: "게임물 통합 사후관리 시스템 구축 사업",
+    period: "2018.03 ~ 2018.08",
+    sortDate: "2018-08",
+    description: null,
+    client: "게임물 관리 위원회",
+    agency: "시스원",
+    role: ["퍼블리싱", "PL",],
+    skills: ["HTML", "CSS", "반응형", "웹접근성"],
     repoUrl: null,
     thumbnail: null
   },

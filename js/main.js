@@ -1,10 +1,11 @@
 
 /* ========================================
-   02. ELEMENTS & STATE
+  02. ELEMENTS & STATE
 ======================================== */
 
 const projectList = document.querySelector("#projectList");
 const projectCount = document.querySelector("#projectCount");
+const sourceFilters = document.querySelector("#sourceFilters"); // 추가
 const roleFilters = document.querySelector("#roleFilters");
 const skillFilters = document.querySelector("#skillFilters");
 const viewToggle = document.querySelector(".view-toggle");
@@ -12,12 +13,13 @@ const viewToggle = document.querySelector(".view-toggle");
 const STORAGE_KEY = "lsh-portfolio-view";
 
 let currentView = getSavedView();
+let currentSource = "전체"; // 추가
 let currentRole = "전체";
 let currentSkill = "전체";
 
 
 /* ========================================
-   03. UTILITY
+  03. UTILITY
 ======================================== */
 
 // HTML 특수문자 처리
@@ -66,7 +68,7 @@ function getUniqueValues(key) {
 
 
 /* ========================================
-   04. PROJECT SORT
+  04. PROJECT SORT
 ======================================== */
 
 const sortedProjects = [...projects].sort((a, b) =>
@@ -76,7 +78,7 @@ const sortedProjects = [...projects].sort((a, b) =>
 
 
 /* ========================================
-   05. FILTER OPTIONS
+  05. FILTER OPTIONS
 ======================================== */
 
 function renderFilterOptions(container, type, values) {
@@ -84,39 +86,45 @@ function renderFilterOptions(container, type, values) {
 
   container.innerHTML = options.map(value => `
     <button type="button"
-            data-filter-type="${type}"
-            data-filter-value="${escapeHTML(value)}"
-            aria-pressed="${value === "전체"}">
+      data-filter-type="${type}"
+      data-filter-value="${escapeHTML(value)}"
+      aria-pressed="${value === "전체"}">
       ${escapeHTML(value)}
     </button>
   `).join("");
 }
 
 function initFilters() {
+  renderFilterOptions(sourceFilters, "source", ["소스 공개"]); // 추가
   renderFilterOptions(roleFilters, "role", getUniqueValues("role"));
   renderFilterOptions(skillFilters, "skill", getUniqueValues("skills"));
 }
 
 
 /* ========================================
-   06. PROJECT FILTER
+  06. PROJECT FILTER
 ======================================== */
 
 function getFilteredProjects() {
   return sortedProjects.filter(project => {
+    // getSafeUrl : 실제로 유효한 HTTP 또는 HTTPS 주소가 존재하는 프로젝트만 소스 공개 대상으로 처리
+    // 추가
+    const sourceMatch = currentSource === "전체" ||
+      (currentSource === "소스 공개" && !!getSafeUrl(project.repoUrl));
+
     const roleMatch = currentRole === "전체" ||
       (Array.isArray(project.role) && project.role.includes(currentRole));
 
     const skillMatch = currentSkill === "전체" ||
       (Array.isArray(project.skills) && project.skills.includes(currentSkill));
 
-    return roleMatch && skillMatch;
+    return sourceMatch && roleMatch && skillMatch;
   });
 }
 
 
 /* ========================================
-   07. PROJECT CARD
+  07. PROJECT CARD
 ======================================== */
 
 function renderMetaItem(label, value) {
@@ -145,10 +153,7 @@ function renderThumbnail(project) {
 
   return `
     <div class="project-thumbnail">
-      <img src="${escapeHTML(src)}"
-           alt="${escapeHTML(project.title)} 프로젝트 화면"
-           loading="lazy"
-           decoding="async">
+      <img src="${escapeHTML(src)}" alt="${escapeHTML(project.title)} 프로젝트 화면" loading="lazy" decoding="async">
     </div>
   `;
 }
@@ -158,7 +163,6 @@ function renderProject(project) {
 
   return `
     <li class="project-item" data-project-id="${escapeHTML(project.id)}">
-
       ${currentView === "grid" ? renderThumbnail(project) : ""}
 
       <div class="project-top">
@@ -182,8 +186,8 @@ function renderProject(project) {
       <div class="project-links">
         ${repoUrl ? `
           <a href="${escapeHTML(repoUrl)}"
-             target="_blank"
-             rel="noopener noreferrer">
+            target="_blank"
+            rel="noopener noreferrer">
             GitHub 소스 보기 ↗
           </a>
         ` : `
@@ -197,7 +201,7 @@ function renderProject(project) {
 
 
 /* ========================================
-   08. PROJECT RENDER
+  08. PROJECT RENDER
 ======================================== */
 
 function renderProjects() {
@@ -206,23 +210,19 @@ function renderProjects() {
   projectCount.textContent = `${filteredProjects.length}개`;
 
   if (filteredProjects.length === 0) {
-    projectList.innerHTML = `
-      <li class="project-empty">
-        조건에 맞는 프로젝트가 없습니다.
-      </li>
-    `;
+    projectList.innerHTML = `<li class="project-empty">조건에 맞는 프로젝트가 없습니다.</li>`;
     return;
   }
-
   projectList.innerHTML = filteredProjects.map(renderProject).join("");
 }
 
 
 /* ========================================
-   09. FILTER EVENT
+  09. FILTER EVENT
 ======================================== */
 
 function updateFilterState(container, type, value) {
+  if (type === "source") currentSource = value; // 추가
   if (type === "role") currentRole = value;
   if (type === "skill") currentSkill = value;
 
@@ -235,7 +235,8 @@ function updateFilterState(container, type, value) {
 }
 
 function initFilterEvents() {
-  [roleFilters, skillFilters].forEach(container => {
+  // 추가
+  [sourceFilters, roleFilters, skillFilters].forEach(container => {
     container.addEventListener("click", event => {
       const button = event.target.closest("button[data-filter-type]");
       if (!button || !container.contains(button)) return;
@@ -251,7 +252,7 @@ function initFilterEvents() {
 
 
 /* ========================================
-   10. VIEW TOGGLE
+  10. VIEW TOGGLE
 ======================================== */
 
 function getSavedView() {
@@ -294,7 +295,7 @@ function initViewToggle() {
 
 
 /* ========================================
-   11. IMAGE ERROR
+  11. IMAGE ERROR
 ======================================== */
 
 function initImageError() {
@@ -311,7 +312,7 @@ function initImageError() {
 
 
 /* ========================================
-   12. INITIALIZE
+  12. INITIALIZE
 ======================================== */
 
 function init() {
