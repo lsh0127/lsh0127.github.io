@@ -1,6 +1,6 @@
 
 /* ========================================
-   01. RESET & BASE
+  01. RESET & BASE
 ======================================== */
 
 :root {
@@ -54,7 +54,7 @@ img {
 
 
 /* ========================================
-   02. COMMON
+  02. COMMON
 ======================================== */
 
 .header,
@@ -66,7 +66,7 @@ main,
 
 
 /* ========================================
-   03. HEADER
+  03. HEADER
 ======================================== */
 
 .header {
@@ -83,7 +83,7 @@ main,
 
 
 /* ========================================
-   04. HERO
+  04. HERO
 ======================================== */
 
 .hero {
@@ -107,7 +107,7 @@ main,
 
 
 /* ========================================
-   05. INTRO
+  05. INTRO
 ======================================== */
 
 .intro {
@@ -142,7 +142,7 @@ main,
 
 
 /* ========================================
-   06. PROJECTS
+  06. PROJECTS
 ======================================== */
 
 .projects {
@@ -171,7 +171,7 @@ main,
 
 
 /* ========================================
-   07. VIEW TOGGLE
+  07. VIEW TOGGLE
 ======================================== */
 
 .view-toggle {
@@ -183,7 +183,14 @@ main,
 }
 
 .view-toggle button {
-  padding: 7px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+
+  /* padding: 7px 15px; */
   border: 0;
   border-radius: 2px;
   background: transparent;
@@ -199,7 +206,7 @@ main,
 
 
 /* ========================================
-   08. PROJECT FILTERS
+  08. PROJECT FILTERS
 ======================================== */
 
 .project-filters {
@@ -222,7 +229,6 @@ main,
   padding-top: 7px;
   color: var(--color-sub);
   font-size: 14px;
-  font-weight: 600;
 }
 
 .filter-options {
@@ -249,18 +255,21 @@ main,
 
 
 /* ========================================
-   09. PROJECT SUMMARY
+  09. PROJECT SUMMARY
 ======================================== */
 
 .project-summary {
-  padding: 25px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
   color: var(--color-sub);
   font-size: 14px;
 }
 
 
 /* ========================================
-   10. PROJECT LIST
+  10. PROJECT LIST
 ======================================== */
 
 .project-list {
@@ -350,7 +359,7 @@ main,
 
 
 /* ========================================
-   11. THUMBNAIL VIEW
+  11. THUMBNAIL VIEW
 ======================================== */
 
 .project-list[data-view="grid"] {
@@ -417,7 +426,7 @@ main,
 
 
 /* ========================================
-   12. EMPTY RESULT
+  12. EMPTY RESULT
 ======================================== */
 
 .project-empty {
@@ -429,7 +438,7 @@ main,
 
 
 /* ========================================
-   13. FOOTER
+  13. FOOTER
 ======================================== */
 
 .footer {
@@ -441,7 +450,7 @@ main,
 
 
 /* ========================================
-   14. RESPONSIVE : TABLET
+  14. RESPONSIVE : TABLET
 ======================================== */
 
 @media (max-width: 1024px) {
@@ -469,7 +478,7 @@ main,
 
 
 /* ========================================
-   15. RESPONSIVE : MOBILE
+  15. RESPONSIVE : MOBILE
 ======================================== */
 
 @media (max-width: 767px) {
