@@ -119,7 +119,7 @@ const projects = [
     agency: "애드캡슐",
     role: ["퍼블리싱", "관리", "PL", ],
     skills: ["HTML", "CSS", "모바일", "웹접근성", ],
-    repoUrl: "https://www.samsunghospital.com/m/",
+    repoUrl: null,
     thumbnail: null
   },
   {
