@@ -27,7 +27,7 @@ const projects = [
     agency: "매그넘빈트",
     role: ["퍼블리싱", ],
     skills: ["HTML", "CSS", "JavaScript", "Design", ],
-    repoUrl: "https://lsh0127.github.io/project-24-skax-admin/",
+    repoUrl: "https://lsh0127.github.io/project-fl-24-skax-admin/",
     thumbnail: null
   },
   {
@@ -40,7 +40,7 @@ const projects = [
     agency: "매그넘빈트",
     role: ["퍼블리싱", ],
     skills: ["HTML", "CSS", "JavaScript", ],
-    repoUrl: "https://lsh0127.github.io/project-24-skax/",
+    repoUrl: "https://lsh0127.github.io/project-fl-23-skax/",
     thumbnail: null
   },
 
