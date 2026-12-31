@@ -131,7 +131,7 @@ const projects = [
     client: "신한",
     agency: "삼도리",
     role: ["퍼블리싱", "PL", "금융권", ],
-    skills: ["HTML", "CSS", "모바일", "웹스퀘어", ],
+    skills: ["HTML", "CSS", "모바일", "React", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -208,7 +208,7 @@ const projects = [
     description: null,
     client: "AXA 손해보험",
     agency: "솔인시스템",
-    role: ["PL", "관리", "금융권", ],
+    role: ["PL", "관리", "금융권", "웹스퀘어", ],
     skills: [],
     repoUrl: null,
     thumbnail: null
