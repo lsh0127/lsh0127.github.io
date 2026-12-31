@@ -85,7 +85,7 @@ const projects = [
   },
   {
     id: 18,
-    title: "NexPrime SCM 모바일 CX 개선",
+    title: "삼성 NexPrime SCM 모바일 CX 개선",
     period: "2024.11 ~ 2024.11",
     sortDate: "2024-11",
     description: null,
@@ -117,7 +117,7 @@ const projects = [
     description: "병원 최초 웹접근성 인증마크 획득",
     client: "삼성서울병원",
     agency: "애드캡슐",
-    role: ["퍼블리싱", "PL", ],
+    role: ["퍼블리싱", "관리", "PL", ],
     skills: ["HTML", "CSS", "모바일", "웹접근성", ],
     repoUrl: null,
     thumbnail: null
@@ -131,7 +131,7 @@ const projects = [
     client: "신한",
     agency: "삼도리",
     role: ["퍼블리싱", "PL", "금융권", ],
-    skills: ["HTML", "CSS", "모바일", "React", ],
+    skills: ["HTML", "CSS", "모바일", "웹스퀘어", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -170,7 +170,7 @@ const projects = [
     client: "에스에스뉴테크",
     agency: "미니 소프트",
     role: ["퍼블리싱", ],
-    skills: ["HTML", "CSS", "모바일", "Vue", ],
+    skills: ["HTML", "CSS", "모바일", "웹스퀘어", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -208,8 +208,8 @@ const projects = [
     description: null,
     client: "AXA 손해보험",
     agency: "솔인시스템",
-    role: ["퍼블리싱", "PL", "관리", "금융권", ],
-    skills: ["HTML", "CSS", ],
+    role: ["PL", "관리", "금융권", ],
+    skills: [],
     repoUrl: null,
     thumbnail: null
   },
