@@ -157,7 +157,7 @@ const projects = [
     client: "롯데렌탈",
     agency: "지트인",
     role: ["퍼블리싱", "PL", ],
-    skills: ["HTML", "CSS", "JavaScript", "모바일", ],
+    skills: ["HTML", "CSS", "jQuery", "모바일", ],
     repoUrl: "https://lsh0127.github.io/project-fl-12-lotterental/",
     thumbnail: null
   },
@@ -189,14 +189,14 @@ const projects = [
   },
   {
     id: 8,
-    title: "농협 올원뱅크 고도화",
+    title: "NH농협 올원뱅크 고도화",
     period: "2021.03 ~ 2021.09",
     sortDate: "2021-09",
     description: null,
     client: "농협정보시스템",
     agency: "프론비즈",
     role: ["퍼블리싱", "PA", ],
-    skills: ["HTML", "CSS", "JQuery", "모바일", "웹접근성", "금융권", ],
+    skills: ["HTML", "CSS", "jQuery", "모바일", "웹접근성", "금융권", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -222,7 +222,7 @@ const projects = [
     client: "KT",
     agency: "오투유엑스",
     role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS", ],
+    skills: ["HTML", "CSS", "jQuery", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -235,7 +235,7 @@ const projects = [
     client: "KB캐피탈",
     agency: "오투유엑스",
     role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS", "모바일", ],
+    skills: ["HTML", "CSS", "jQuery", "모바일", ],
     repoUrl: "https://lsh0127.github.io/project-fl-6-kbcapital/",
     thumbnail: null
   },
@@ -248,7 +248,7 @@ const projects = [
     client: "롯데 컬쳐웍스",
     agency: "메가존",
     role: ["퍼블리싱", "PL",],
-    skills: ["HTML", "CSS", "모바일", "웹접근성", ],
+    skills: ["HTML", "CSS", "jQuery", "모바일", "웹접근성", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -261,7 +261,7 @@ const projects = [
     client: "금성출판사",
     agency: "미니게이트",
     role: ["퍼블리싱", ],
-    skills: ["HTML", "CSS", "반응형", ],
+    skills: ["HTML", "CSS", "jQuery", "반응형", ],
     repoUrl: null,
     thumbnail: null
   },
@@ -274,7 +274,7 @@ const projects = [
     client: "SKT",
     agency: "다솜 ENC",
     role: ["퍼블리싱", ],
-    skills: ["HTML", "CSS", ],
+    skills: ["HTML", "CSS", "JavaScript"],
     repoUrl: null,
     thumbnail: null
   },
